@@ -1,0 +1,2 @@
+# Accountrix
+AI Bookkeeping App
